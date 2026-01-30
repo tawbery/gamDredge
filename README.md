@@ -1,2 +1,5 @@
 # gamDredge
-Given the unreliability of the select = TRUE method in mgcv with complex data structures, a custom dredging function is here presented. This function is comparable to the MuMIn package (Barton, 2025) but allows the use of GAMs. The function sequentially drops a user-defined set of terms to better explore the model space.
+
+`gamDredge` is a lightweight R utility for exploring model space in **generalized additive models (GAMs)**.
+
+In complex GAMs, the `select = TRUE` option in **mgcv** can yield unstable or hard-to-interpret results. `gamDredge` addresses this by implementing a custom dredging approach—conceptually similar to **MuMIn** (Barton, 2025)—but fully compatible with GAMs. Model terms are sequentially removed from a user-defined candidate set, allowing structured and reproducible comparison of alternative model formulations.
